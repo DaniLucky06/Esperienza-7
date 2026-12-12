@@ -1,0 +1,22 @@
+
+%progettazione (nominale)
+i_0 = 0.75e-3; 
+R_1 = 1e4;
+G_cm = 0.5; 
+R_c = 1e4;
+G_delta = 30;
+R_E = 120;
+
+
+%estrazione parametri
+
+f = 
+for i = :
+[V1, V2, t] = get_rigol_csv('');
+[fit_out] = fit_sine_poly(t,V1,0,f);
+
+phase = 
+V_out = 
+
+
+end
